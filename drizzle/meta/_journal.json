@@ -29,6 +29,13 @@
       "when": 1795103485338,
       "tag": "0003_billing",
       "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1795182062084,
+      "tag": "0004_stripe_events",
+      "breakpoints": true
     }
   ]
 }
