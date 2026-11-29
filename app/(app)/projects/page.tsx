@@ -37,7 +37,7 @@ async function ProjectList() {
   return (
     <>
       {projects.length === 0 && (
-        <p className="mt-2 text-muted-foreground">No projects yet.</p>
+        <p className="mt-2 text-muted-foreground">You don't have any projects yet.</p>
       )}
       <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {projects.map((project) => (
