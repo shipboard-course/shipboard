@@ -50,6 +50,13 @@
       "when": 1795614824652,
       "tag": "0006_rate_limits",
       "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1796045989600,
+      "tag": "0007_issue_updated_at_index",
+      "breakpoints": true
     }
   ]
 }
