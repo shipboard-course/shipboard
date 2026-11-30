@@ -1,5 +1,5 @@
 {
-  "id": "7bd07909-5259-4e15-8b9e-2b20ce62dcbb",
+  "id": "da329c09-4ae3-49c2-b135-2014a1492c50",
   "prevId": "132ea139-007c-41d6-a937-635522927362",
   "version": "7",
   "dialect": "postgresql",
@@ -387,7 +387,8 @@
           "name": "priority",
           "type": "text",
           "primaryKey": false,
-          "notNull": true
+          "notNull": true,
+          "default": "'normal'"
         },
         "assignee_id": {
           "name": "assignee_id",
