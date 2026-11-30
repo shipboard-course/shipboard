@@ -10,6 +10,10 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 # Two values the app reads when it's built and started. On our machine
 # they come from .env, which Git never sees. Made up, like the keys in
 # .env.test: nothing outside this runner trusts them.
